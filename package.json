@@ -1,6 +1,7 @@
 {
   "name": "ipa-tools",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "version": "0.0.0",
   "description": "Toolkit for working with phonology and the IPA",
   "type": "module",

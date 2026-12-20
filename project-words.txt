@@ -8,6 +8,7 @@ labiodentals
 laryngealized
 laryngeals
 linguolabial
+MITNC
 obstruents
 palatoalveolar
 peaceiris
@@ -15,6 +16,7 @@ pharyngealized
 pharyngeals
 pnpm
 postalveolar
+pretraining
 retroflexes
 rhoticity
 suprasegmentals
